@@ -2,6 +2,7 @@
 - 😃 I’m a fullstack developer leaning toward front-end
 - 💼 I'm a freelancer, [EL Websolutions](https://www.el-websolutions.com/)
 - 👨🏻‍🎓 Graduated Communicatie Multimedia Design(CMD) NHL Stenden Leeuwarden
+- ❤️ Creator of MemoryVault
 
 ## 🛠️ Current projects:
 
@@ -9,9 +10,10 @@
 
 ## Active projects
 
-- 🖼️ [Memory Vault](https://www.memory-vault.app/), (🔓)
-  - further development
+- 🖼️ [Memory Vault](https://www.memory-vault.app/) (Open-Source), (🔓)
+  - Further development
   - SEO (blogs, backlinks, etc.)
+  - Maintenance
 - 🎲 [DICELabel](https://dicelabel.com/), (🔒)
 
 ## ✅ Finished projects
@@ -20,4 +22,4 @@
 - 🧑🏻‍💻 Personal [Portfolio](https://github.com/EgbertLudema/EgbertLudema-Portfolio-2026), (🔓)
 - 💻 Admin dashboard for [Steunpunt Friesland](https://steunpuntzorgenonderwijs.frl/), using [Laraval](https://laravel.com/) combined with [Filament](https://filamentphp.com/), (🔒)
 - 🌐 A global search & replace [Wordpress](https://wordpress.com/) plugin, (🔓)
-- 🛒 A [Magento 2](https://business.adobe.com/products/magento/magento-commerce.html) blank webshop using the [Hyvä](https://www.hyva.io/) theme, optimized for CRO, (🔒)
+- 🛒 A [Magento 2](https://business.adobe.com/products/magento/magento-commerce.html) blank webshop using the [Hyvä](https://www.hyva.io/) theme, Conversion Rate Optimized(CRO), (🔒)
